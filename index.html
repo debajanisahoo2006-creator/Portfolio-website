@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Basic settings -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Debajani |  Aspiring Front-End Developer Portfolio - HTML, CSS, JavaScript
+    </title>
+    <meta
+      name="title"
+      content="Debajani |Aspiring Front-End Developer Portfolio - HTML, CSS, JavaScript"
+    />
+    <meta
+      name="description"
+      content="Hi, I'm Debajani, a Aspiring front-end developer specializing in building clean, responsive websites using HTML, CSS, and JavaScript. View my projects and get in touch!"
+    />
+    <meta
+      name="keywords"
+      content="Debajani,  Aspiring developer, web developer, HTML, CSS, JavaScript, portfolio, responsive websites, beginner developer"
+    />
+    <meta name="author" content="Debajani" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Google Fonts (optional but nice) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ====== NAVBAR ====== -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">MyPortfolio</div>
+        <nav class="nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ====== HERO / HOME SECTION ====== -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1 class="typing-line line-1">Hi, I'm <span>Debajani</span></h1>
+          <h2 class="typing-line line-2">Front-End Developer</h2>
+          <p class="typing-line line-3">
+            I build simple and clean websites using HTML, CSS, and JavaScript.
+            This is my first portfolio website.
+          </p>
+          <a href="#projects" class="btn">View My Work</a>
+        </div>
+        <div class="hero-image">
+          <!-- Put an image named profile.jpg in the images folder -->
+          <img src="./images/debajani.jpeg" alt="Profile photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== ABOUT SECTION ====== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          Hello! I'm a beginner web developer learning how to create websites
+          using HTML, CSS, and JavaScript. I enjoy turning ideas into simple,
+          clean, and responsive web pages.
+        </p>
+        <p>Skills I'm learning:</p>
+        <ul class="skills-list">
+          <li>HTML - structure of web pages</li>
+          <li>CSS - styling and layout</li>
+          <li>JavaScript - interactivity</li>
+          <li>Git & GitHub - version control</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====== PROJECTS SECTION ====== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <!-- Put an image named project1.jpg in images folder (optional) -->
+            <img src="images/projects.jpeg" alt="Project 1 screenshot" />
+            <h3>Simple Landing Page</h3>
+            <p>A basic responsive landing page built with HTML and CSS.</p>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <img src="images/projects2.jpeg" alt="Project 2 screenshot" />
+            <h3>JavaScript Calculator</h3>
+            <p>A simple calculator using HTML, CSS, and JavaScript.</p>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <img src="images/projects3.jpeg" alt="Project 3 screenshot" />
+            <h3>To-Do List App</h3>
+            <p>A small app to manage daily tasks, built with JavaScript.</p>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONTACT SECTION ====== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p>
+          Feel free to reach out if you want to work together or have any
+          questions.
+        </p>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input
+              required
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              required
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              required
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Your message"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Debajani. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Link to JS file -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
